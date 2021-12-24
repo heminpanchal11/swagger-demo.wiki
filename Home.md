@@ -13,3 +13,7 @@ First of all import following dependencies in your pom.xml
 			<artifactId>springfox-swagger-ui</artifactId>
 			<version>2.9.2</version>
 		</dependency>
+
+if everything goes as plan, you will see following page by opening following address in browser.
+
+
